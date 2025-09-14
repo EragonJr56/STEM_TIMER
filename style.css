@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e1e2f;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  position: relative;
+}
+
+.timer-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.circle {
+  position: relative;
+  width: 220px;
+  height: 220px;
+}
+
+svg {
+  transform: rotate(-90deg);
+  width: 220px;
+  height: 220px;
+}
+
+circle {
+  fill: none;
+  stroke-width: 10;
+  stroke: #00ffcc;
+  opacity: 0.3;
+}
+
+#progress {
+  stroke: #00ffcc;
+  stroke-dasharray: 565;
+  stroke-dashoffset: 565;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.time-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  gap: 5px;
+}
+
+.time-display input {
+  width: 40px;
+  text-align: center;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  outline: none;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#startPause {
+  background: #00ffcc;
+  color: #1e1e2f;
+}
+
+#reset {
+  background: #ff4c4c;
+  color: white;
+}
+
+.presets {
+  position: absolute;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.presets button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+}
+
+.presets button:hover {
+  background: #00ffcc;
+  color: #1e1e2f;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .presets {
+    position: static;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+  }
+}

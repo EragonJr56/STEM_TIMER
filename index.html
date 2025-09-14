@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="timer-section">
+      <div class="circle">
+        <svg>
+          <circle cx="100" cy="100" r="90"></circle>
+          <circle id="progress" cx="100" cy="100" r="90"></circle>
+        </svg>
+        <div class="time-display">
+          <input type="number" id="hours" min="0" max="99" value="0"> :
+          <input type="number" id="minutes" min="0" max="59" value="0"> :
+          <input type="number" id="seconds" min="0" max="59" value="0">
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="startPause">Start</button>
+        <button id="reset">Reset</button>
+      </div>
+    </div>
+
+    <div class="presets">
+      <button onclick="setPreset(5)">5 Min</button>
+      <button onclick="setPreset(15)">15 Min</button>
+      <button onclick="setPreset(30)">30 Min</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
